@@ -60,3 +60,8 @@ The artifact:
 AI systems execute.
 Execution requires control.
 Control requires verification.
+
+## Key: remproof-2026-06
+
+Additional REMProof signing public key (Ed25519), published 2026-06.
+Proof artifacts signed with key_id remproof-2026-06 verify against remproof_public_2026-06.pem.
